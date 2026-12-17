@@ -1,3 +1,36 @@
+lxml-html-clean (0.4.4-1~deb13u1) trixie; urgency=medium
+
+  * Non-maintainer upload.
+  * Rebuild for trixie.
+    - CVE-2026-28348: CSS @import Filter Bypass via Unicode Escapes
+    - CVE-2026-28350: <base> tag injection through default Cleaner
+                      configuration
+
+
+ -- Adrian Bunk <bunk@debian.org>  Thu, 18 Jun 2026 20:48:59 +0300
+
+lxml-html-clean (0.4.4-1) unstable; urgency=medium
+
+  * New upstream version.
+  * Bump standards version.
+
+ -- Matthias Klose <doko@debian.org>  Fri, 06 Mar 2026 08:37:31 +0100
+
+lxml-html-clean (0.4.3-1) unstable; urgency=medium
+
+  * New upstream version. Closes: #1114193.
+  * Bump standards version.
+
+ -- Matthias Klose <doko@debian.org>  Sun, 05 Oct 2025 11:15:18 +0200
+
+lxml-html-clean (0.4.2-1) unstable; urgency=medium
+
+  * New upstream version.
+  * `lxml_html_clean` now correctly handles HTML input as bytes
+    as it did before the 0.2.0 release.
+
+ -- Matthias Klose <doko@debian.org>  Wed, 23 Apr 2025 07:47:04 +0200
+
 lxml-html-clean (0.4.1-1) unstable; urgency=medium
 
   * New upstream version.
