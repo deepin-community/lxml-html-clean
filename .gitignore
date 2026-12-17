@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+*.pyo
+.tox
+dist/
+docs/_build
+build/
+lxml_html_clean.egg-info/
